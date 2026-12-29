@@ -1,143 +1,132 @@
 # 👋 Welcome to My GitHub Profile!
 
-# Sumit Patil | React Frontend Developer & DevOps Enthusiast 🚀
+# **Sumit Patil | React Frontend Developer & DevOps Enthusiast 🚀**
 
-👋 Hi, I'm **Sumit Patil**, a Software Developer from Pune, Maharashtra, India.
+<p align="center">
+  <b>Building. Learning. Automating. Improving.</b>
+</p>
 
-💻 React.js Developer with **11 months of professional experience** building responsive and interactive web applications.
-
-⚙️ Hands-on experience with Python, FastAPI, REST APIs, Docker, Linux, and full-stack development.
-
-☁️ Exploring AWS, Terraform, Kubernetes, and modern DevOps practices through practical projects.
-
-**Build. Learn. Automate. Improve.**
+<p align="center">
+  📍 Pune, Maharashtra, India
+</p>
 
 ---
 
-### 🌟 About Me
+## 🌟 About Me
 
-I'm passionate about building software applications and exploring modern development and infrastructure technologies.
+Hello! I'm **Sumit Patil**, a developer passionate about building modern web applications and exploring DevOps technologies.
 
-My interests include:
+I have **11 months of professional experience in React.js development** and hands-on project experience in Python, FastAPI, REST APIs, databases, Docker, and Linux.
 
-- ⚛️ Frontend development with React.js, JavaScript, and TypeScript.
-- 🐍 Backend development using Python and FastAPI.
-- 🔗 REST API integration and database management.
-- 🐳 Containerization using Docker and Docker Compose.
-- ☁️ Cloud infrastructure and AWS technologies.
-- 🔄 CI/CD automation and GitHub Actions.
-- 🐧 Linux environments and infrastructure troubleshooting.
-- ☸️ Learning Kubernetes and cloud-native technologies.
+I enjoy developing responsive user interfaces, building backend services, automating workflows, and learning cloud-native technologies.
 
-I'm continuously improving my skills by building practical projects and exploring real-world engineering challenges.
+- 💻 React Frontend Developer
+- ⚙️ Exploring DevOps, Cloud & Infrastructure Automation
+- 🚀 Building full-stack and AI-assisted projects
+- 🐳 Working with Docker, Linux, and CI/CD workflows
+- ☁️ Learning AWS, Terraform, and Kubernetes
 
 ---
 
-### 🎯 What I'm Working On
+## 🎯 What I'm Working On
 
-- 🚀 Building full-stack applications and interactive web experiences.
-- 🛠️ Developing AI-assisted DevOps tools and incident investigation workflows.
-- ☁️ Exploring AWS EKS and Terraform-based infrastructure.
-- 🔧 Improving my knowledge of Linux, Docker, CI/CD, and Kubernetes.
-- 📚 Learning through hands-on projects and continuous experimentation.
+- ⚡ Building full-stack applications using React, TypeScript, Python, and FastAPI.
+- 🤖 Developing AI-assisted DevOps tools and automation workflows.
+- 🏗️ Exploring AWS infrastructure and Kubernetes deployments.
+- 🔄 Improving CI/CD pipelines and containerized application workflows.
+- 📚 Continuously learning modern software engineering practices.
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 | Category | Technologies |
 |---|---|
-| Frontend | React.js, JavaScript, TypeScript, HTML5, CSS3, Vite, Tailwind CSS |
-| Backend | Python, FastAPI, Node.js, Express.js, REST APIs |
-| Database | PostgreSQL, SQLite, SQLAlchemy, Alembic |
-| DevOps | Linux, Docker, Docker Compose, NGINX, GitHub Actions |
-| Cloud & Infrastructure | AWS, Terraform, EKS, Kubernetes, IAM |
-| Testing & Tools | Pytest, Git, GitHub, VS Code |
+| **Frontend** | React.js, JavaScript, TypeScript, HTML5, CSS3, Vite, Tailwind CSS |
+| **Backend** | Python, FastAPI, Node.js, Express.js, REST APIs |
+| **Database** | PostgreSQL, SQLite, SQLAlchemy, Alembic |
+| **DevOps** | Docker, Docker Compose, NGINX, Linux, GitHub Actions |
+| **Cloud & Infrastructure** | AWS, Terraform, Kubernetes |
+| **Testing & Tools** | Pytest, Git, GitHub, VS Code |
+| **Monitoring** | Prometheus, Grafana |
 
 ---
 
-### 🔥 Featured Projects
+## 🔥 Featured Projects
 
-#### 🏏 Krikbuzz Live
-**AI-Assisted Live Cricket Match Centre**
+### 🏏 Krikbuzz Live
+AI-powered live cricket match centre featuring live scores, ball-by-ball commentary, match analytics, predictions, and fan interaction.
 
-A live cricket match centre featuring ball-by-ball updates, WebSocket communication, match analytics, predictions, and fan interaction.
+**Tech Stack:** React, TypeScript, FastAPI, SQLite, WebSockets
 
-**Tech Stack:** React · TypeScript · FastAPI · SQLite · WebSockets
+### 🤖 OpsPilot – AI DevOps Incident Assistant
+An AI-assisted DevOps incident analysis project designed to help understand infrastructure issues and maintain incident memory.
 
-#### 🤖 OpsPilot – AI DevOps Incident Assistant
-**AI-Assisted DevOps Incident Investigation Platform**
+**Tech Stack:** Python, FastAPI, SQLite, Docker, GitHub Actions
 
-An incident investigation platform focused on Kubernetes incident analysis, incident memory, and troubleshooting workflows.
+### 📊 Uptime Monitor
+A monitoring application designed to perform scheduled service checks, detect incidents, and maintain monitoring history.
 
-**Tech Stack:** Python · FastAPI · SQLite · Docker · GitHub Actions
+**Tech Stack:** Python, FastAPI, React, PostgreSQL, SQLAlchemy, Pytest, Docker Compose
 
-#### 📊 Uptime Monitor
-**Website and API Monitoring Platform**
+### 📚 LibraryHub
+A containerized library application demonstrating multi-container deployment, reverse proxy configuration, and CI workflows.
 
-A monitoring platform with scheduled endpoint health checks, incident detection, database persistence, migrations, and automated tests.
+**Tech Stack:** React, PostgreSQL, Docker, Docker Compose, NGINX, Linux, GitHub Actions
 
-**Tech Stack:** Python · FastAPI · React · PostgreSQL · SQLAlchemy · Docker Compose · Pytest
+### ☁️ Production-Grade Kubernetes Platform
+An ongoing infrastructure project exploring AWS EKS, Terraform, Kubernetes ingress, and cloud infrastructure.
 
-#### 📚 LibraryHub
-**DevOps and Infrastructure Project**
-
-A containerized book library application focused on multi-container orchestration, NGINX reverse proxy, Linux runtime, and CI workflows.
-
-**Tech Stack:** Docker · Docker Compose · NGINX · Linux · GitHub Actions
-
-#### ☸️ Production-Grade Kubernetes Platform
-**AWS EKS Infrastructure Project**
-
-An infrastructure project organized around Terraform-based EKS provisioning and Kubernetes TLS/ClusterIssuer ingress configuration.
-
-**Status:** 🚧 Work in Progress
-
-**Tech Stack:** AWS · Terraform · EKS · ECR · IAM · Kubernetes
+**Tech Stack:** AWS, EKS, Terraform, Kubernetes, Helm
 
 ---
 
-### 💼 Professional Experience
+## 💼 Professional Experience
 
-**React Frontend Developer — Shekru Labs India Pvt. Ltd.**
+**React Frontend Developer**  
+Shekru Labs India Pvt. Ltd. | Pune, Maharashtra
 
-📍 Pune, Maharashtra, India
-
-**11 Months – Present**
-
-- Developing frontend applications using React.js, JavaScript, and TypeScript.
-- Building reusable and responsive UI components.
-- Integrating REST APIs.
-- Debugging frontend issues and handling application state.
-- Collaborating through Git and GitHub workflows.
+- 11 months of professional React.js development experience.
+- Developed reusable UI components using React, JavaScript, and TypeScript.
+- Integrated REST APIs into frontend applications.
+- Worked on debugging, state management, and error handling.
+- Used Git and GitHub for version control and collaboration.
 
 ---
 
-### 🎓 Education
+## 🎓 Education
 
 **Bachelor of Engineering – Computer Science**
 
-SSBT's College of Engineering and Technology  
-Jalgaon, Maharashtra
+SSBT's College of Engineering and Technology, Jalgaon
 
 📅 2020 – 2024  
-🎓 CGPA: 8.16 / 10
+🎯 CGPA: 8.16 / 10
 
 ---
 
-### 📢 Connect With Me
+## 📢 Connect With Me
 
-- 💼 LinkedIn → [Sumit Patil](https://www.linkedin.com/in/sumit-patil-0311151b3/)
-- 🐙 GitHub → [@Sumitpatilk](https://github.com/Sumitpatilk)
-- 📧 Email → [sumitspatil212@gmail.com](mailto:sumitspatil212@gmail.com)
-- 🌐 Portfolio → Coming Soon
+<p align="left">
+  <a href="https://github.com/Sumitpatilk">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sumit-patil-0311151b3/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:sumitspatil212@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-### 💪 Let's Build Together!
+## 💪 Let's Build Something Great Together!
 
-I'm interested in connecting with developers, collaborating on practical projects, and exploring opportunities in React Frontend Development and DevOps.
+I'm always interested in learning, collaborating, and working on exciting software development and DevOps projects.
 
-⭐ Thanks for visiting my GitHub profile!
+**Thanks for visiting my profile! ⭐**
 
-**Keep Learning. Keep Building. Keep Growing.** 🚀
+<p align="center">
+  <i>Build • Learn • Automate • Repeat</i>
+</p>
